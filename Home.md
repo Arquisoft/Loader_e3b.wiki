@@ -1,10 +1,10 @@
 Primera reunión
 Código:
--Iván
--Pablo
++Iván
++Pablo
 Pruebas:
--Manu
--Diego
++Manu
++Diego
 
 Documentación
-Todos
++Todos
